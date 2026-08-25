@@ -84,6 +84,14 @@ export default function About() {
         </aside>
       </section>
 
+      <section className="about-section about-mission">
+        <div className="about-mission-copy">
+          <p className="about-kicker"> 
+            Mission
+          </p>
+        </div>
+      </section>
+
       <section className="about-section about-journey">
         <div className="about-journey-head">
           <p className="about-kicker">How it works</p>
