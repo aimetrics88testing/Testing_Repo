@@ -8,6 +8,10 @@ const categoryVisuals = {
     image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop',
     blurb: 'Gadgets & gear',
   },
+  medicines: {
+    image: "https:images.unplash.com/photo-1584308666744-24d5c474f2ae?w=900&h=600&fit=crop",
+    blurb: "Wellness for you"
+  }
   'women-dresses': {
     image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=600&fit=crop',
     blurb: 'Fresh silhouettes',
