@@ -67,6 +67,18 @@ export default function Footer() {
             An enterprise retail platform for everyday essentials, fashion, and technology —
             built for reliable fulfillment and customer care at scale.
           </p>
+          <div className="footer-categories-inner">
+            {categories.map((category) => (
+              <li key={category.slug}>
+                <Link to={`/category/${category.slug}`}>{category.name}</Link>
+                <img src={category.image} alt={category.name} />
+                <p>{category.blurb}</p>
+                <button>Shop Now</button>
+                </Link>
+                </li>
+                ))}
+              </li>
+          </div>
           <address className="footer-address">
             ShopEase Retail Pvt. Ltd.
             <br />
