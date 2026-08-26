@@ -13,13 +13,27 @@ export default function Footer() {
             <h2>Stay ahead with ShopEase</h2>
             <p>Product updates, exclusive offers, and order tips — straight to your inbox.</p>
           </div>
+          <div className="footer-newsletter-categories">
+            {categories.map((category) => (
+              <Link to={`/category/${category.slug}`} key={category.slug}>
+                {category.name}
+              </Link>
+            ))}
+          </div>
+          <div className="footer-newsletter-form-categories">
+            {categories.map((category) => {
+              return (
+                <form key={category.slug}></form>
+              )
+            })}
+          </div>
           <form
             className="footer-newsletter-form"
             onSubmit={(event) => event.preventDefault()}
             aria-label="Newsletter signup"
           >
             <label className="sr-only" htmlFor="footer-email">
-              Work or personal email
+              Email address
             </label>
             <input
               id="footer-email"
@@ -34,51 +48,15 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="footer-categories">
-        <h4>Categories</h4>
-        <div className="footer-categories-inner">
-          <ul>
-            {categories.map((category) => (
-              <li key={category.slug}>
-                <Link to={`/category/${category.slug}`}>{category.name}</Link>
-              </li>
-            ))}
-            {categories.map((category) => (
-              <li key={category.slug}>
-                <Link to={`/category/${category.slug}`}>{category.name}</Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <ul>
-          {categories.map((category) => (
-            <li key={category.slug}>
-              <Link to={`/category/${category.slug}`}>{category.name}</Link>
-            </li>
-          ))}
-        </ul>
-      </div>
       <div className="footer-inner">
         <div className="footer-col footer-col-brand">
           <Link to="/" className="footer-brand">
             ShopEase
           </Link>
           <p>
-            An enterprise retail platform for everyday essentials, fashion, and technology —
-            built for reliable fulfillment and customer care at scale.
+            Everyday essentials, fashion, and technology — built for clear prices in ₹ and
+            reliable customer care across India.
           </p>
-          <div className="footer-categories-inner">
-            {categories.map((category) => (
-              <li key={category.slug}>
-                <Link to={`/category/${category.slug}`}>{category.name}</Link>
-                <img src={category.image} alt={category.name} />
-                <p>{category.blurb}</p>
-                <button>Shop Now</button>
-                </Link>
-                </li>
-                ))}
-              </li>
-          </div>
           <address className="footer-address">
             ShopEase Retail Pvt. Ltd.
             <br />
@@ -90,7 +68,7 @@ export default function Footer() {
           </address>
           <ul className="footer-contact">
             <li>
-              <a href="tel:+18005550142">+1 (800) 555-0142</a>
+              <a href="tel:+912255550142">+91 22 5555 0142</a>
             </li>
             <li>
               <a href="mailto:care@shopease.demo">care@shopease.demo</a>
@@ -122,9 +100,6 @@ export default function Footer() {
               <Link to="/customer-care">Help center</Link>
             </li>
             <li>
-              <Link to="/profile">Track your order</Link>
-            </li>
-            <li>
               <Link to="/customer-care">Shipping &amp; delivery</Link>
             </li>
             <li>
@@ -132,6 +107,9 @@ export default function Footer() {
             </li>
             <li>
               <Link to="/cart">Your cart</Link>
+            </li>
+            <li>
+              <Link to="/profile">Your profile</Link>
             </li>
             <li>
               <a href="mailto:care@shopease.demo">Contact support</a>
@@ -146,19 +124,13 @@ export default function Footer() {
               <Link to="/about">About ShopEase</Link>
             </li>
             <li>
-              <a href="#careers">Careers</a>
+              <Link to="/offers">Offers</Link>
             </li>
             <li>
-              <a href="#press">Press &amp; media</a>
+              <Link to="/customer-care">Customer Care</Link>
             </li>
             <li>
-              <a href="#investors">Investor relations</a>
-            </li>
-            <li>
-              <a href="#sustainability">Sustainability</a>
-            </li>
-            <li>
-              <a href="#partners">Partner with us</a>
+              <Link to="/">Home</Link>
             </li>
           </ul>
         </div>
@@ -203,23 +175,17 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="footer-bottom-inner">
           <p>
-            &copy; {year} ShopEase Retail Pvt. Ltd. All rights reserved. CIN: U52100MH2018PTC312456
+            &copy; {year} ShopEase Retail Pvt. Ltd. All rights reserved.
           </p>
           <ul className="footer-legal">
             <li>
-              <a href="#privacy">Privacy policy</a>
+              <Link to="/customer-care">Help</Link>
             </li>
             <li>
-              <a href="#terms">Terms of use</a>
+              <Link to="/about">About</Link>
             </li>
             <li>
-              <a href="#cookies">Cookie policy</a>
-            </li>
-            <li>
-              <a href="#accessibility">Accessibility</a>
-            </li>
-            <li>
-              <a href="#sitemap">Sitemap</a>
+              <Link to="/offers">Offers</Link>
             </li>
           </ul>
         </div>
