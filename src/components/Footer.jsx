@@ -34,6 +34,30 @@ export default function Footer() {
         </div>
       </div>
 
+      <div className="footer-categories">
+        <h4>Categories</h4>
+        <div className="footer-categories-inner">
+          <ul>
+            {categories.map((category) => (
+              <li key={category.slug}>
+                <Link to={`/category/${category.slug}`}>{category.name}</Link>
+              </li>
+            ))}
+            {categories.map((category) => (
+              <li key={category.slug}>
+                <Link to={`/category/${category.slug}`}>{category.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <ul>
+          {categories.map((category) => (
+            <li key={category.slug}>
+              <Link to={`/category/${category.slug}`}>{category.name}</Link>
+            </li>
+          ))}
+        </ul>
+      </div>
       <div className="footer-inner">
         <div className="footer-col footer-col-brand">
           <Link to="/" className="footer-brand">
