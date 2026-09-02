@@ -27,7 +27,7 @@
 }
 
 .profile-form input:focus {
-  outline: 2px solid rgba(26, 92, 255, 0.35);
+  outline: 2px solid rgba(31, 107, 74, 0.35);
   border-color: var(--color-accent);
 }
 

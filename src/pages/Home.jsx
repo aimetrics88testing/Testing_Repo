@@ -38,17 +38,17 @@ export default function Home() {
       <section className="hero">
         <div className="hero-content">
           <p className="hero-brand">ShopEase</p>
-          <h1>Everything you need, without the noise</h1>
+          <h1>Calm shopping for busy Indian days</h1>
           <p className="hero-sub">
-            Fashion, electronics, beauty, medicines, and daily essentials — priced in ₹ and ready
-            to ship across India.
+            Fashion, electronics, beauty, medicines, and essentials — clear ₹ prices, quick
+            browsing, and care that answers.
           </p>
           <div className="hero-actions">
             <a href="#featured" className="btn btn-primary">
               Shop featured
             </a>
-            <Link to="/offers" className="btn btn-ghost">
-              See offers
+            <Link to="/category/electronics" className="btn btn-ghost">
+              Browse electronics
             </Link>
           </div>
         </div>
@@ -57,16 +57,16 @@ export default function Home() {
       <section className="section home-categories">
         <div className="section-head">
           <h2>Shop by category</h2>
-          <p>Jump into the aisle you need.</p>
+          <p>Six aisles. One calm storefront.</p>
         </div>
         <div className="category-mosaic">
-          {categories.map((category) => {
+          {categories.map((category, index) => {
             const visual = categoryVisuals[category.slug]
             return (
               <Link
                 key={category.slug}
                 to={`/category/${category.slug}`}
-                className="category-tile"
+                className={`category-tile${index === 0 ? ' is-wide' : ''}`}
               >
                 <img src={visual.image} alt="" loading="lazy" />
                 <span className="category-tile-copy">
@@ -85,8 +85,8 @@ export default function Home() {
             <h2>Featured picks</h2>
             <p>Handpicked favorites from across the store.</p>
           </div>
-          <Link to="/category/electronics" className="home-featured-link">
-            Browse all electronics
+          <Link to="/offers" className="home-featured-link">
+            See this week’s offers
           </Link>
         </div>
         <ProductGrid products={featured} />
@@ -96,8 +96,8 @@ export default function Home() {
         <div className="home-offer-inner">
           <div>
             <p className="home-offer-kicker">Limited deals</p>
-            <h2>Save more this week</h2>
-            <p>Electronics Fest, Medicine Care, and Fashion Friday — live on Offers.</p>
+            <h2>Save in ₹ this week</h2>
+            <p>Electronics Fest, Medicine Care, and Fashion Friday are live on Offers.</p>
           </div>
           <Link to="/offers" className="btn btn-primary">
             View all offers
@@ -108,18 +108,23 @@ export default function Home() {
       <section className="section home-story">
         <div className="home-story-copy">
           <p className="home-offer-kicker">Why ShopEase</p>
-          <h2>Clear prices. Calm shopping. Care that answers.</h2>
+          <h2>Built in Mumbai for everyday India</h2>
           <p>
-            We built ShopEase so discovery feels simple — from Mumbai HQ to your doorstep, with
-            support when you need it.
+            From discovery to doorstep — transparent pricing, dependable shipping, and support
+            hours that match when you actually shop.
           </p>
-          <Link to="/about" className="btn btn-ghost">
-            Our story
-          </Link>
+          <div className="home-story-actions">
+            <Link to="/about" className="btn btn-primary">
+              Our story
+            </Link>
+            <Link to="/customer-care" className="btn btn-ghost">
+              Get help
+            </Link>
+          </div>
         </div>
         <div className="home-story-visual" aria-hidden="true">
           <img
-            src="https://images.unsplash.com/photo-1555529902-5261145633bf?w=900&h=700&fit=crop"
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000&h=800&fit=crop"
             alt=""
           />
         </div>

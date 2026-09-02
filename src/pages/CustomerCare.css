@@ -17,7 +17,7 @@
 
 .care-hero {
   background:
-    linear-gradient(125deg, rgba(12, 25, 41, 0.94), rgba(13, 63, 212, 0.82)),
+    linear-gradient(125deg, rgba(18, 32, 24, 0.94), rgba(13, 63, 212, 0.82)),
     var(--color-accent-deep);
   color: #fff;
   padding: 3rem 0 2.75rem;
@@ -127,8 +127,8 @@ a.care-channel-detail:hover {
 
 .care-topic:hover {
   transform: translateY(-2px);
-  border-color: rgba(26, 92, 255, 0.35);
-  box-shadow: 0 14px 32px rgba(12, 25, 41, 0.1);
+  border-color: rgba(31, 107, 74, 0.35);
+  box-shadow: 0 14px 32px rgba(18, 32, 24, 0.1);
   text-decoration: none;
 }
 
@@ -184,7 +184,7 @@ a.care-channel-detail:hover {
   padding: 1.75rem 1.85rem;
   border-radius: var(--radius);
   background:
-    linear-gradient(125deg, rgba(13, 63, 212, 0.96), rgba(12, 25, 41, 0.92)),
+    linear-gradient(125deg, rgba(13, 63, 212, 0.96), rgba(18, 32, 24, 0.92)),
     var(--color-accent-deep);
   color: #fff;
   box-shadow: var(--shadow-sm);

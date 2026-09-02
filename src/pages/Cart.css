@@ -91,14 +91,14 @@
 
 .cart-item:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(12, 25, 41, 0.1);
+  box-shadow: 0 14px 32px rgba(18, 32, 24, 0.1);
 }
 
 .cart-item-image {
   display: block;
   border-radius: 10px;
   overflow: hidden;
-  background: #dce4f2;
+  background: #d8e8df;
 }
 
 .cart-item-image img {
@@ -164,7 +164,7 @@
   height: 1.75rem;
   border: none;
   border-radius: 8px;
-  background: rgba(26, 92, 255, 0.12);
+  background: rgba(31, 107, 74, 0.12);
   color: var(--color-accent-deep);
   cursor: pointer;
   font-size: 1rem;
@@ -172,7 +172,7 @@
 }
 
 .qty-controls button:hover {
-  background: rgba(26, 92, 255, 0.22);
+  background: rgba(31, 107, 74, 0.22);
 }
 
 .cart-item-side {
@@ -230,7 +230,7 @@
 }
 
 .cart-shipping-hint.is-free {
-  background: rgba(26, 92, 255, 0.1);
+  background: rgba(31, 107, 74, 0.1);
   color: var(--color-accent-deep);
 }
 
@@ -277,7 +277,7 @@
   margin: 0.85rem 0 0;
   padding: 0.65rem 0.75rem;
   border-radius: 10px;
-  background: rgba(26, 92, 255, 0.08);
+  background: rgba(31, 107, 74, 0.08);
   color: var(--color-accent-deep);
   font-size: 0.9rem;
 }
@@ -336,4 +336,18 @@
   .cart-header {
     flex-direction: column;
   }
+}
+
+.header {
+  text-size : 0.08rem;
+  text-color : pink;
+  font-color : black;
+  display : none;
+  font-weight : 200;
+  font-family : arial;
+  font-size : 8;
+  font-style : italic;
+  display : flex;
+  justify-content: center;
+  align-items : center;
 }

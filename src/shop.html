@@ -1,271 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ShopSphere - Premium Store</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase — Premium Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --ink: #0c1929;
+      --muted: #5a6b7d;
+      --accent: #1a5cff;
+      --accent-deep: #0d3fd4;
+      --coral: #ff5c3a;
+      --bg: #e8edf5;
+      --surface: #ffffff;
+      --border: rgba(12, 25, 41, 0.1);
+      --radius: 14px;
+      --max: 1120px;
+      --font-display: 'Syne', 'Segoe UI', sans-serif;
+      --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+    }
 
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-body{
-    background:#f5f7fb;
-}
+    body {
+      font-family: var(--font-body);
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 520px at 8% -8%, rgba(26, 92, 255, 0.16), transparent 55%),
+        radial-gradient(900px 480px at 96% 0%, rgba(255, 92, 58, 0.14), transparent 50%),
+        linear-gradient(180deg, var(--bg) 0%, #f4f6fb 48%, #eef1f8 100%);
+      line-height: 1.5;
+    }
 
-header{
-    background:#111827;
-    color:white;
-    padding:20px 60px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
+    a { color: var(--accent-deep); text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
-.logo{
-    font-size:28px;
-    font-weight:bold;
-    color:#38bdf8;
-}
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(244, 246, 251, 0.9);
+      border-bottom: 1px solid var(--border);
+    }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:20px;
-}
+    .wrap {
+      width: min(100% - 2rem, var(--max));
+      margin: 0 auto;
+    }
 
-.hero{
-    background:linear-gradient(135deg,#2563eb,#06b6d4);
-    color:white;
-    padding:80px 60px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
+    .header-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
 
-.hero-text h1{
-    font-size:48px;
-    margin-bottom:20px;
-}
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--accent-deep);
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
 
-.btn-primary{
-    background:#2563eb;
-    color:white;
-    padding:12px 20px;
-    border-radius:8px;
-    text-decoration: none;
-}
+    .logo:hover { color: var(--accent); text-decoration: none; }
 
-.btn{
-    background:white;
-    color:#2563eb;
-    padding:12px 20px;
-    border-radius:8px;
-    text-decoration:none;
-    font-weight:bold;
-}
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      justify-content: flex-end;
+    }
 
-.btn-primary:hover{
-    background-color: #06b6d4;
-    transform:translateY(-2px);
-    box-shadow: 0 4px 12px rgpa(0,1,0,0,1);
-    text-replace: none;
-    transition: all 0.3s ease;
-}
+    nav a {
+      padding: 0.55rem 0.85rem;
+      border-radius: 8px;
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
 
-.btn:hover{
-    background-color: #06b6d4;
-    transform:translateY(-2px);
-    box-shadow: 0 4px 12px rgpa(0,1,0,0,1);
-    text-replace: none;
-    transition: all 0.3s ease;
-    cursor:pointer;
-    color:#2563eb;
-    border:1px solid #2563eb;
-    cursor:pointer;
-}
+    nav a:hover {
+      background: rgba(26, 92, 255, 0.1);
+      color: var(--accent-deep);
+      text-decoration: none;
+    }
 
-.section{
-    padding:50px 60px;
-}
+    .hero {
+      min-height: min(62vh, 520px);
+      display: flex;
+      align-items: flex-end;
+      color: #fff;
+      background:
+        linear-gradient(118deg, rgba(12, 25, 41, 0.94) 0%, rgba(13, 63, 212, 0.76) 48%, rgba(255, 92, 58, 0.52) 100%),
+        url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&h=900&fit=crop') center / cover;
+    }
 
-.section h2{
-    margin-bottom:25px;
-    color:#1f2937;
-}
+    .hero-inner {
+      padding: 3.5rem 0;
+      max-width: 38rem;
+    }
 
-.products{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
+    .hero-brand {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 0.35rem;
+      letter-spacing: -0.03em;
+    }
 
-.card{
-    background:white;
-    border-radius:12px;
-    overflow:hidden;
-    box-shadow:0 4px 12px rgba(0,0,0,0.08);
-    transition:.3s;
-}
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      font-weight: 500;
+      margin-bottom: 0.85rem;
+    }
 
-.card:hover{
-    transform:translateY(-5px);
-}
+    .hero p {
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 36ch;
+      margin-bottom: 1.25rem;
+    }
 
-.card img{
-    width:100%;
-    height:220px;
-    object-fit:cover;
-}
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
 
-.card-content{
-    padding:16px;
-}
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.7rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
 
-.price{
-    color:#2563eb;
-    font-size:22px;
-    font-weight:bold;
-    margin:10px 0;
-}
+    .btn:hover { text-decoration: none; }
 
-.buy-btn{
-    display:inline-block;
-    background:#2563eb;
-    color:white;
-    padding:10px 18px;
-    border-radius:6px;
-    text-decoration:none;
-}
+    .btn-primary { background: var(--coral); color: #fff; }
+    .btn-primary:hover { background: #e84a2a; }
 
-.features{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
+    .btn-ghost {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #fff;
+    }
 
-.feature{
-    background:white;
-    padding:20px;
-    border-radius:10px;
-    text-align:center;
-}
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
 
-footer{
-    background:#111827;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:40px;
-}
-</style>
+    .section { padding: 2.75rem 0; }
+
+    .section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(12, 25, 41, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(12, 25, 41, 0.12);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      background: #dce4f2;
+    }
+
+    .card-content { padding: 1rem 1.1rem 1.2rem; }
+
+    .card-content h3 {
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .card-content p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .price {
+      color: var(--accent-deep);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .buy-btn {
+      display: inline-flex;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .buy-btn:hover {
+      background: var(--accent-deep);
+      text-decoration: none;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1.25rem;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 28px rgba(12, 25, 41, 0.06);
+    }
+
+    .feature h3 {
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .feature p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 1rem;
+      background: linear-gradient(180deg, #0c1929 0%, #07111c 100%);
+      color: rgba(255, 255, 255, 0.85);
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+
+    @media (max-width: 640px) {
+      .header-inner { flex-wrap: wrap; padding: 0.75rem 0; }
+      nav { width: 100%; justify-content: flex-start; }
+    }
+  </style>
 </head>
 <body>
-
-<header>
-    <div class="logo">ShopSphere</div>
-
-    <nav>
-        #
-        #
-        #Deals</a>
-        #
-    </nav>
-</header>
-
-<section class="hero">
-    <div class="hero-text">
-        <h1>Upgrade Your Lifestyle</h1>
-        <p>
-            Discover premium gadgets, fashion, accessories,
-            and home essentials at unbeatable prices.
-        </p>
-        #Shop Now</a>
+  <header>
+    <div class="wrap header-inner">
+      <a href="/" class="logo">ShopEase</a>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#why">Why us</a>
+        <a href="#deals">Deals</a>
+      </nav>
     </div>
+  </header>
 
-    <div>
-        /500x300"
-             alt="Hero Product">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="hero-brand">ShopEase</p>
+      <h1>Upgrade your everyday, without the noise</h1>
+      <p>
+        Gadgets, fashion, and home essentials — priced in ₹ with clear deals and reliable care.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Shop now</a>
+        <a href="#deals" class="btn btn-ghost">See deals</a>
+      </div>
     </div>
-</section>
+  </section>
 
-<section class="section">
-    <h2>Trending Products</h2>
+  <section class="wrap section" id="products">
+    <h2>Trending products</h2>
+    <p class="section-sub">A quick look at popular picks from the ShopEase catalog.</p>
 
     <div class="products">
-
-        <div class="card">
-            <img src="https://via.placeholder.com           <div class="card-content">
-                <h3>Wireless Headphones</h3>
-                <p>Premium sound experience with noise cancellation.</p>
-                <div class="price">$149</div>
-                #-btn">Add to Cart</a>
-            </div>
+      <article class="card">
+        <img
+          src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=440&fit=crop"
+          alt="Wireless headphones"
+        />
+        <div class="card-content">
+          <h3>Wireless Headphones</h3>
+          <p>Premium sound with noise cancellation.</p>
+          <div class="price">₹10,799</div>
+          <a href="#products" class="buy-btn">Add to cart</a>
         </div>
+      </article>
 
-        <div class="card">
-            via.placeholder.com/300x220">
-            <div class="card-content">
-                <h3>Smart Watch</h3>
-                <p>Track health, fitness and notifications.</p>
-                <div class="price">$199</div>
-                #">Add to Cart</a>
-            </div>
+      <article class="card">
+        <img
+          src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=440&fit=crop"
+          alt="Smart watch"
+        />
+        <div class="card-content">
+          <h3>Smart Watch</h3>
+          <p>Track health, fitness, and notifications.</p>
+          <div class="price">₹20,699</div>
+          <a href="#products" class="buy-btn">Add to cart</a>
         </div>
+      </article>
 
-        <div class="card">
-            https://via.placeholder.com/300x220">
-            <div class="card-content">
-                <h3>Gaming Keyboard</h3>
-                <p>RGB mechanical keyboard with premium switches.</p>
-                <div class="price">$89</div>
-                <a href="#" class="buy-btn">Add to Cart</a>
-            <card">
-            https://via.placeholder.com/300x220
-            <div class="card-content">
-                <h3>4K Monitor</h3>
-                <p>Ultra-wide display for work and gaming.</p>
-                <div class="price">$349</div>
-                #="buy-btn">Add to Cart</a>
-            </div>
+      <article class="card">
+        <img
+          src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=440&fit=crop"
+          alt="Gaming keyboard"
+        />
+        <div class="card-content">
+          <h3>Gaming Keyboard</h3>
+          <p>RGB mechanical keys with premium switches.</p>
+          <div class="price">₹7,499</div>
+          <a href="#products" class="buy-btn">Add to cart</a>
         </div>
+      </article>
 
+      <article class="card">
+        <img
+          src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&h=440&fit=crop"
+          alt="4K monitor"
+        />
+        <div class="card-content">
+          <h3>4K Monitor</h3>
+          <p>Ultra-clear display for work and play.</p>
+          <div class="price">₹28,999</div>
+          <a href="#products" class="buy-btn">Add to cart</a>
+        </div>
+      </article>
     </div>
-</section>
+  </section>
 
-<section class="section">
-    <h2>Why Shop With Us?</h2>
-
+  <section class="wrap section" id="why">
+    <h2>Why shop with us?</h2>
+    <p class="section-sub">Clear prices, dependable delivery, and support that answers.</p>
     <div class="features">
-        <div class="feature">
-            <h3>🚚 Free Shipping</h3>
-            <p>Orders above $50 qualify for free delivery.</p>
-        </div>
-
-        <div class="feature">
-            <h3>🔒 Secure Payments</h3>
-            <p>100% protected transactions and checkout.</p>
-        </div>
-
-        <div class="feature">
-            <h3>⭐ Premium Quality</h3>
-            <p>Only trusted brands and tested products.</p>
-        </div>
-
-        <div class="feature">
-            <h3>↩ Easy Returns</h3>
-            <p>Hassle-free 30-day return policy.</p>
-        </div>
+      <div class="feature">
+        <h3>Free shipping</h3>
+        <p>Orders above ₹1,999 qualify for free delivery across India.</p>
+      </div>
+      <div class="feature">
+        <h3>Secure payments</h3>
+        <p>UPI, cards, NetBanking, and COD — protected checkout.</p>
+      </div>
+      <div class="feature">
+        <h3>Premium quality</h3>
+        <p>Curated products across electronics, fashion, and essentials.</p>
+      </div>
+      <div class="feature">
+        <h3>Easy returns</h3>
+        <p>Unused items can be returned within 30 days for a full refund.</p>
+      </div>
     </div>
-</section>
+  </section>
 
-<footer>
-    © 2026 ShopSphere. All Rights Reserved.
-</footer>
+  <section class="wrap section" id="deals">
+    <h2>This week’s deals</h2>
+    <p class="section-sub">Demo savings inspired by the ShopEase Offers page.</p>
+    <div class="features">
+      <div class="feature">
+        <h3>Electronics Fest · 15% OFF</h3>
+        <p>Headphones, watches, and more — valid through 31 Aug 2026.</p>
+      </div>
+      <div class="feature">
+        <h3>Medicine Care · Flat ₹50 OFF</h3>
+        <p>On medicine orders above ₹299. Use code CARE50 (demo).</p>
+      </div>
+    </div>
+  </section>
 
+  <footer>
+    © 2026 ShopEase Retail Pvt. Ltd. All rights reserved.
+  </footer>
 </body>
 </html>

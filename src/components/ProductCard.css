@@ -11,13 +11,13 @@
 
 .product-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 16px 36px rgba(12, 25, 41, 0.12);
+  box-shadow: 0 16px 36px rgba(18, 32, 24, 0.12);
 }
 
 .product-image-wrap {
   display: block;
   aspect-ratio: 1;
-  background: #dce4f2;
+  background: #d8e8df;
   overflow: hidden;
 }
 
