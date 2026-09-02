@@ -21,15 +21,22 @@ export default function Category() {
   }
 
   return (
-    <div className="category-page page-block">
-      <div className="section-head">
-        <p className="eyebrow">
-          <Link to="/">Home</Link> / Products
-        </p>
-        <h1>{category.name}</h1>
-        <p>{products.length} products available</p>
+    <div className="category-page">
+      <section className="category-hero">
+        <img src={category.image} alt="" />
+        <div className="category-hero-copy">
+          <p className="eyebrow">
+            <Link to="/">Home</Link> / Shop
+          </p>
+          <h1>{category.name}</h1>
+          <p>
+            {category.blurb} · {products.length} products
+          </p>
+        </div>
+      </section>
+      <div className="page-block category-grid-wrap">
+        <ProductGrid products={products} />
       </div>
-      <ProductGrid products={products} title={category.name} />
     </div>
   )
 }

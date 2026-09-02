@@ -8,11 +8,26 @@ const journey = [
   },
   {
     title: 'Add what you need',
-    text: 'Build a cart, adjust quantities, and keep shopping until you are ready.',
+    text: 'Build a bag, adjust quantities, and keep shopping until you are ready.',
   },
   {
     title: 'Get help when it matters',
     text: 'Customer Care and chat cover shipping questions, returns, and order updates.',
+  },
+]
+
+const pillars = [
+  {
+    title: 'Fair prices',
+    text: 'Every product is listed in Indian Rupees with the number you will actually pay.',
+  },
+  {
+    title: 'Short paths',
+    text: 'From aisle to bag in a few taps — no maze of banners in between.',
+  },
+  {
+    title: 'Human hours',
+    text: 'Support that is staffed Mon–Sat, 9:00–19:00 IST, plus an in-app helper.',
   },
 ]
 
@@ -22,7 +37,7 @@ export default function About() {
       <section className="about-intro">
         <div className="about-intro-inner">
           <div className="about-intro-copy">
-            <p className="about-brand">ShopEase</p>
+            <p className="about-kicker">ShopEase</p>
             <h1>Shopping should feel calm — even when life does not.</h1>
             <p className="about-lede">
               We are a Mumbai-based retail platform for fashion, electronics, beauty,
@@ -67,7 +82,7 @@ export default function About() {
           </p>
           <p>
             From our office in Bandra Kurla Complex, we curate products across six categories and
-            keep the path from discovery to cart intentionally short.
+            keep the path from discovery to bag intentionally short.
           </p>
         </div>
         <aside className="about-origin-aside">
@@ -85,11 +100,16 @@ export default function About() {
       </section>
 
       <section className="about-section about-mission">
-        <div className="about-mission-copy">
-          <p className="about-kicker"> 
-            Mission
-          </p>
-        </div>
+        <p className="about-kicker">Mission</p>
+        <h2>Three things we will not compromise</h2>
+        <ul className="about-pillars">
+          {pillars.map((pillar) => (
+            <li key={pillar.title}>
+              <h3>{pillar.title}</h3>
+              <p>{pillar.text}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="about-section about-journey">

@@ -35,7 +35,7 @@ export default function Profile() {
             name="name"
             value={form.name}
             onChange={handleChange}
-            placeholder="Alex Morgan"
+            placeholder="Aanya Sharma"
             required
           />
         </label>
@@ -46,7 +46,7 @@ export default function Profile() {
             name="email"
             value={form.email}
             onChange={handleChange}
-            placeholder="alex@example.com"
+            placeholder="aanya@email.com"
             required
           />
         </label>
@@ -57,7 +57,7 @@ export default function Profile() {
             name="phone"
             value={form.phone}
             onChange={handleChange}
-            placeholder="+1 555 0100"
+            placeholder="+91 98xxx xxxxx"
           />
         </label>
         <button type="submit" className="btn btn-primary">

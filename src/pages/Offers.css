@@ -12,13 +12,11 @@
 }
 
 .offers-kicker-light {
-  color: rgba(255, 227, 219, 0.9);
+  color: var(--color-saffron);
 }
 
 .offers-hero {
-  background:
-    linear-gradient(125deg, rgba(12, 25, 41, 0.94), rgba(13, 63, 212, 0.82)),
-    var(--color-accent-deep);
+  background: linear-gradient(125deg, rgba(28, 36, 48, 0.97), rgba(18, 24, 32, 0.94));
   color: #fff;
   padding: 3rem 0 2.75rem;
   animation: offersRise 0.55s ease both;
@@ -125,11 +123,6 @@
 
 .offers-featured-copy .btn-primary {
   align-self: flex-start;
-  background: var(--color-coral);
-}
-
-.offers-featured-copy .btn-primary:hover {
-  background: #e84a2a;
 }
 
 .offers-grid {
@@ -228,9 +221,7 @@
   flex-wrap: wrap;
   padding: 1.75rem 1.85rem;
   border-radius: var(--radius);
-  background:
-    linear-gradient(125deg, rgba(13, 63, 212, 0.96), rgba(12, 25, 41, 0.92)),
-    var(--color-accent-deep);
+  background: linear-gradient(125deg, rgba(28, 36, 48, 0.97), rgba(18, 24, 32, 0.94));
   color: #fff;
   box-shadow: var(--shadow-sm);
 }
@@ -253,11 +244,12 @@
 }
 
 .offers-foot-actions .btn-primary {
-  background: var(--color-coral);
+  background: var(--color-saffron);
+  color: var(--color-ink);
 }
 
 .offers-foot-actions .btn-primary:hover {
-  background: #e84a2a;
+  background: #c98d05;
 }
 
 .offers-foot-actions .btn-ghost {

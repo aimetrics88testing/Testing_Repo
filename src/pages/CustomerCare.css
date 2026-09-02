@@ -12,13 +12,11 @@
 }
 
 .care-kicker-light {
-  color: rgba(255, 227, 219, 0.9);
+  color: var(--color-saffron);
 }
 
 .care-hero {
-  background:
-    linear-gradient(125deg, rgba(18, 32, 24, 0.94), rgba(13, 63, 212, 0.82)),
-    var(--color-accent-deep);
+  background: linear-gradient(125deg, rgba(28, 36, 48, 0.97), rgba(18, 24, 32, 0.94));
   color: #fff;
   padding: 3rem 0 2.75rem;
   animation: careRise 0.55s ease both;
@@ -127,8 +125,8 @@ a.care-channel-detail:hover {
 
 .care-topic:hover {
   transform: translateY(-2px);
-  border-color: rgba(31, 107, 74, 0.35);
-  box-shadow: 0 14px 32px rgba(18, 32, 24, 0.1);
+  border-color: rgba(196, 92, 38, 0.35);
+  box-shadow: 0 14px 32px rgba(23, 20, 17, 0.1);
   text-decoration: none;
 }
 
@@ -183,9 +181,7 @@ a.care-channel-detail:hover {
   flex-wrap: wrap;
   padding: 1.75rem 1.85rem;
   border-radius: var(--radius);
-  background:
-    linear-gradient(125deg, rgba(13, 63, 212, 0.96), rgba(18, 32, 24, 0.92)),
-    var(--color-accent-deep);
+  background: linear-gradient(125deg, rgba(28, 36, 48, 0.97), rgba(18, 24, 32, 0.94));
   color: #fff;
   box-shadow: var(--shadow-sm);
 }
@@ -208,11 +204,12 @@ a.care-channel-detail:hover {
 }
 
 .care-foot-actions .btn-primary {
-  background: var(--color-coral);
+  background: var(--color-saffron);
+  color: var(--color-ink);
 }
 
 .care-foot-actions .btn-primary:hover {
-  background: #e84a2a;
+  background: #c98d05;
 }
 
 .care-foot-actions .btn-ghost {

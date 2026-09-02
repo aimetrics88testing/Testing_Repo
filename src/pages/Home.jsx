@@ -3,32 +3,12 @@ import { categories, getFeaturedProducts } from '../data/products'
 import ProductGrid from '../components/ProductGrid'
 import './Home.css'
 
-const categoryVisuals = {
-  electronics: {
-    image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop',
-    blurb: 'Gadgets & gear',
-  },
-  'women-dresses': {
-    image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=600&fit=crop',
-    blurb: 'Fresh silhouettes',
-  },
-  'men-dresses': {
-    image: 'https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800&h=600&fit=crop',
-    blurb: 'Sharp everyday wear',
-  },
-  'daily-essentials': {
-    image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&h=600&fit=crop',
-    blurb: 'Home staples',
-  },
-  'beauty-products': {
-    image: 'https://images.unsplash.com/photo-1596462502278-27bfdd403348?w=800&h=600&fit=crop',
-    blurb: 'Glow & care',
-  },
-  medicines: {
-    image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=800&h=600&fit=crop',
-    blurb: 'Everyday wellness',
-  },
-}
+const promises = [
+  { title: 'Free shipping', text: 'On orders above ₹1,999, anywhere in India.' },
+  { title: 'Easy returns', text: 'Unused items come back within 30 days.' },
+  { title: 'Clear ₹ prices', text: 'No surprise conversions at checkout.' },
+  { title: 'Care that answers', text: 'Mon–Sat, 9:00–19:00 IST — plus in-app chat.' },
+]
 
 export default function Home() {
   const featured = getFeaturedProducts()
@@ -36,57 +16,81 @@ export default function Home() {
   return (
     <div className="home-page">
       <section className="hero">
-        <div className="hero-content">
-          <p className="hero-brand">ShopEase</p>
-          <h1>Calm shopping for busy Indian days</h1>
-          <p className="hero-sub">
-            Fashion, electronics, beauty, medicines, and essentials — clear ₹ prices, quick
-            browsing, and care that answers.
-          </p>
-          <div className="hero-actions">
-            <a href="#featured" className="btn btn-primary">
-              Shop featured
-            </a>
-            <Link to="/category/electronics" className="btn btn-ghost">
-              Browse electronics
-            </Link>
+        <div className="hero-inner">
+          <div className="hero-copy">
+            <p className="hero-kicker">Mumbai · Est. for everyday India</p>
+            <h1>Shop the week without the noise.</h1>
+            <p className="hero-sub">
+              Fashion, electronics, beauty, medicines, and home — curated aisles, honest offers,
+              and a bag that totals in ₹.
+            </p>
+            <div className="hero-actions">
+              <a href="#featured" className="btn btn-primary">
+                Shop featured
+              </a>
+              <Link to="/offers" className="btn btn-ghost">
+                This week’s deals
+              </Link>
+            </div>
+          </div>
+          <div className="hero-collage" aria-hidden="true">
+            <img
+              className="hero-photo hero-photo-main"
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&h=1100&fit=crop"
+              alt=""
+            />
+            <img
+              className="hero-photo hero-photo-side"
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop"
+              alt=""
+            />
           </div>
         </div>
       </section>
 
+      <section className="home-promises">
+        <ul>
+          {promises.map((item) => (
+            <li key={item.title}>
+              <strong>{item.title}</strong>
+              <span>{item.text}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section className="section home-categories">
         <div className="section-head">
+          <p className="eyebrow">Aisles</p>
           <h2>Shop by category</h2>
-          <p>Six aisles. One calm storefront.</p>
+          <p>Six rooms. One storefront.</p>
         </div>
         <div className="category-mosaic">
-          {categories.map((category, index) => {
-            const visual = categoryVisuals[category.slug]
-            return (
-              <Link
-                key={category.slug}
-                to={`/category/${category.slug}`}
-                className={`category-tile${index === 0 ? ' is-wide' : ''}`}
-              >
-                <img src={visual.image} alt="" loading="lazy" />
-                <span className="category-tile-copy">
-                  <strong>{category.name}</strong>
-                  <span>{visual.blurb}</span>
-                </span>
-              </Link>
-            )
-          })}
+          {categories.map((category, index) => (
+            <Link
+              key={category.slug}
+              to={`/category/${category.slug}`}
+              className={`category-tile${index === 0 ? ' is-wide' : ''}`}
+            >
+              <img src={category.image} alt="" loading="lazy" />
+              <span className="category-tile-copy">
+                <strong>{category.name}</strong>
+                <span>{category.blurb}</span>
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 
       <section className="section home-featured" id="featured">
         <div className="section-head home-featured-head">
           <div>
-            <h2>Featured picks</h2>
+            <p className="eyebrow">Editor’s picks</p>
+            <h2>Featured this week</h2>
             <p>Handpicked favorites from across the store.</p>
           </div>
           <Link to="/offers" className="home-featured-link">
-            See this week’s offers
+            See all offers
           </Link>
         </div>
         <ProductGrid products={featured} />
@@ -96,7 +100,7 @@ export default function Home() {
         <div className="home-offer-inner">
           <div>
             <p className="home-offer-kicker">Limited deals</p>
-            <h2>Save in ₹ this week</h2>
+            <h2>Save in ₹ before Friday fades</h2>
             <p>Electronics Fest, Medicine Care, and Fashion Friday are live on Offers.</p>
           </div>
           <Link to="/offers" className="btn btn-primary">
