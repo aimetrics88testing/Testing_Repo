@@ -1,70 +1,76 @@
-import { useState } from 'react'
-import './Profile.css'
+import { useState } from 'react';
+import './Profile.css';
 
 export default function Profile() {
-  const [form, setForm] = useState({
-    name: '',
-    email: '',
-    phone: '',
-  })
-  const [saved, setSaved] = useState(false)
+  const [fullName, setFullName] = useState('');
+  const [emailAddress, setEmailAddress] = useState('');
+  const [phoneNumber, setPhoneNumber] = useState('');
+  const [message, setMessage] = useState('');
 
-  const handleChange = (event) => {
-    const { name, value } = event.target
-    setForm((prev) => ({ ...prev, [name]: value }))
-    setSaved(false)
-  }
+  const saveProfile = (e) => {
+    e.preventDefault();
 
-  const handleSubmit = (event) => {
-    event.preventDefault()
-    setSaved(true)
-  }
+    setMessage('Profile saved for this session.');
+  };
 
   return (
-    <div className="page-block profile-page">
-      <div className="section-head">
-        <h1>Your profile</h1>
-        <p>Manage your account details. Changes stay in this session only.</p>
-      </div>
+    <section className="page-block profile-page">
+      <header className="section-head">
+        <h1>Profile Settings</h1>
+        <p>Update and review your personal information.</p>
+      </header>
 
-      <form className="profile-form" onSubmit={handleSubmit}>
-        <label>
-          Full name
+      <form className="profile-form" onSubmit={saveProfile}>
+        <div className="field-group">
+          <label htmlFor="fullname">Full Name</label>
           <input
+            id="fullname"
             type="text"
-            name="name"
-            value={form.name}
-            onChange={handleChange}
+            value={fullName}
             placeholder="Aanya Sharma"
+            onChange={(e) => {
+              setFullName(e.target.value);
+              setMessage('');
+            }}
             required
           />
-        </label>
-        <label>
-          Email
+        </div>
+
+        <div className="field-group">
+          <label htmlFor="email">Email Address</label>
           <input
+            id="email"
             type="email"
-            name="email"
-            value={form.email}
-            onChange={handleChange}
+            value={emailAddress}
             placeholder="aanya@email.com"
+            onChange={(e) => {
+              setEmailAddress(e.target.value);
+              setMessage('');
+            }}
             required
           />
-        </label>
-        <label>
-          Phone
+        </div>
+
+        <div className="field-group">
+          <label htmlFor="phone">Mobile Number</label>
           <input
+            id="phone"
             type="tel"
-            name="phone"
-            value={form.phone}
-            onChange={handleChange}
+            value={phoneNumber}
             placeholder="+91 98xxx xxxxx"
+            onChange={(e) => {
+              setPhoneNumber(e.target.value);
+              setMessage('');
+            }}
           />
-        </label>
+        </div>
+
         <button type="submit" className="btn btn-primary">
-          Save profile
+          Update Profile
         </button>
-        {saved && <p className="save-note">Profile saved for this session.</p>}
+
+        {message && <p className="save-note">{message}</p>}
       </form>
-    </div>
-  )
+    </section>
+  );
 }
