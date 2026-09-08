@@ -446,35 +446,98 @@ a.care-channel-detail:hover {
   }
 }
 
+
+.continue-link-secondary {
+  margin-top: 0.35rem;
+  color: rgba(255, 255, 255, 0.4);
+  font-weight: 500;
+}
+
+.continue-link-secondary:hover {
+  color: rgba(255, 255, 255, 0.75);
+}
+
 /* ═══════════════════════════════════════════════════════════════════════════
-   RESPONSIVE
+   ANIMATION
    ═══════════════════════════════════════════════════════════════════════════ */
-@media (max-width: 820px) {
-  .care-channels {
-    grid-template-columns: 1fr;
+@keyframes cartRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
   }
-
-  .care-topics {
-    grid-template-columns: 1fr;
-  }
-
-  .care-foot-panel {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-@media (max-width: 480px) {
-  .care-hero {
-    padding: 2.75rem 0 2.5rem;
+/* ═══════════════════════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Tablet: narrow the summary but keep side-by-side ── */
+@media (max-width: 960px) {
+  .cart-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 290px);
+    gap: 1.25rem;
+  }
+}
+
+/* ── Small tablet / large phone: stack layout ── */
+@media (max-width: 740px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
-  .care-faq-list li {
-    padding: 1.1rem 1.25rem;
+  .cart-summary {
+    position: static;
+    /* summary moves below the list on mobile */
   }
 
-  .care-faq-list p {
-    padding-left: 0;
+  .cart-header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* ── Phone ── */
+@media (max-width: 520px) {
+  .cart-item {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .cart-item-image img {
+    width: 80px;
+    height: 80px;
+  }
+
+  /* side panel drops below and spans full width */
+  .cart-item-side {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cart-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .cart-header h1 {
+    font-size: 1.85rem;
+  }
+
+  /* full-width clear bag button on mobile */
+  .cart-header .btn-ghost {
+    align-self: flex-start;
+  }
+
+  .cart-summary {
+    padding: 1.5rem 1.25rem;
   }
 }
