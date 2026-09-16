@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import './CustomerCare.css'
+import './Taking.css'
 
 const channels = [
   {

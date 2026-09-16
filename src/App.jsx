@@ -3,10 +3,10 @@ import Layout from './components/Layout'
 import Home from './pages/Home'
 import Category from './pages/Category'
 import Cart from './pages/Cart'
-import Profile from './pages/Profile'
-import CustomerCare from './pages/CustomerCare'
+import Profile from './pages/Main'
+import CustomerCare from './pages/Taking'
 import Offers from './pages/Offers'
-import ProductDetail from './pages/ProductDetail'
+import ProductDetail from './pages/Information'
 import About from './pages/About'
 
 export default function App() {

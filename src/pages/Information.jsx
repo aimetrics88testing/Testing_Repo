@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { getCategoryBySlug, getProductById, getProductsByCategory } from '../data/products'
 import { useCart } from '../context/CartContext'
 import ProductGrid from '../components/ProductGrid'
-import './ProductDetail.css'
+import './Information.css'
 
 export default function ProductDetail() {
   const { id } = useParams()
