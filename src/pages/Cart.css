@@ -54,6 +54,12 @@
   flex-shrink: 0;
 }
 
+.btn-ghost{
+  border-color: #f97316;
+  color: var(--ct-amber-deep);
+  background-color: #16a34a;
+}
+
 /* ─── Button overrides ───────────────────────────────────────────────────── */
 .cart-page .btn-primary,
 .cart-empty-page .btn-primary {
