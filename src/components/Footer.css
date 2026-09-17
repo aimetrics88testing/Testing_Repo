@@ -1,27 +1,35 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Footer.css
+   ═══════════════════════════════════════════════════════════════════════════ */
+
 .site-footer {
   margin-top: auto;
-  background: linear-gradient(180deg, #2b1a12 0%, #1d120d 100%);
-  color: rgba(255, 255, 255, 0.9);
+  background: var(--color-bg-card);
+  border-top: 1px solid rgba(59, 130, 246, 0.12);
+  color: var(--color-ink);
 }
 
 .footer-kicker {
-  margin: 0 0 0.35rem;
-  font-size: 0.76rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+  margin: 0 0 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-saffron);
+  color: var(--color-blue);
 }
 
+/* ─── Newsletter strip ───────────────────────────────────────────────────── */
 .footer-newsletter {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  background: linear-gradient(135deg, rgba(154, 92, 53, 0.12), rgba(242, 211, 176, 0.08));
+  border-bottom: 1px solid rgba(59, 130, 246, 0.1);
+  background: linear-gradient(135deg,
+    rgba(59, 130, 246, 0.07) 0%,
+    rgba(245, 158, 11, 0.05) 100%);
 }
 
 .footer-newsletter-inner {
   width: min(100% - 2rem, var(--max-w));
   margin: 0 auto;
-  padding: 2rem 0;
+  padding: 2.25rem 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -30,138 +38,153 @@
 
 .footer-newsletter-copy h2 {
   font-family: var(--font-display);
-  font-size: 1.6rem;
-  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-ink);
   margin: 0 0 0.3rem;
+  letter-spacing: -0.03em;
 }
 
 .footer-newsletter-copy p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 0.95rem;
+  color: var(--color-muted);
+  font-size: 0.93rem;
 }
 
 .footer-newsletter-form {
   display: flex;
   gap: 0.5rem;
   flex-shrink: 0;
-  width: min(100%, 420px);
+  width: min(100%, 400px);
 }
 
 .footer-newsletter-form input {
   flex: 1;
   min-width: 0;
-  padding: 0.78rem 0.95rem;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.72rem 1rem;
+  border: 1px solid rgba(59, 130, 246, 0.2);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  color: #fff;
+  background: rgba(59, 130, 246, 0.05);
+  color: var(--color-ink);
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .footer-newsletter-form input::placeholder {
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--color-muted);
 }
 
 .footer-newsletter-form input:focus {
-  outline: 2px solid rgba(154, 92, 53, 0.7);
-  outline-offset: 1px;
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.14);
 }
 
 .footer-newsletter-form button {
-  padding: 0.78rem 1.25rem;
+  padding: 0.72rem 1.3rem;
   border: none;
   border-radius: 999px;
-  background: linear-gradient(135deg, #f9efe6, var(--color-saffron));
-  color: var(--color-ink);
+  background: var(--color-blue);
+  color: #fff;
   font-weight: 800;
+  font-size: 0.9rem;
   cursor: pointer;
   white-space: nowrap;
+  box-shadow: 0 4px 14px var(--color-blue-glow);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .footer-newsletter-form button:hover {
-  filter: brightness(1.04);
+  background: var(--color-blue-deep);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.38);
 }
 
+/* ─── Main grid ──────────────────────────────────────────────────────────── */
 .footer-inner {
   width: min(100% - 2rem, var(--max-w));
   margin: 0 auto;
-  padding: 3rem 0 2.25rem;
+  padding: 3rem 0 2.5rem;
   display: grid;
   grid-template-columns: 1.6fr repeat(4, 1fr);
-  gap: 2rem 1.75rem;
+  gap: 2rem 2rem;
 }
 
 .footer-brand {
   display: inline-block;
   font-family: var(--font-display);
-  font-size: 1.55rem;
-  font-weight: 700;
-  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-ink);
   text-decoration: none;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.85rem;
+  letter-spacing: -0.04em;
+  transition: color 0.18s ease;
 }
 
 .footer-brand:hover {
+  color: var(--color-gold);
   text-decoration: none;
-  color: var(--color-saffron);
 }
 
 .footer-col h4 {
   font-family: var(--font-body);
-  font-size: 0.75rem;
-  font-weight: 800;
+  font-size: 0.7rem;
+  font-weight: 900;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-saffron);
-  margin: 0 0 0.95rem;
+  letter-spacing: 0.14em;
+  color: var(--color-blue);
+  margin: 0 0 1rem;
 }
 
 .footer-col-brand p {
-  color: rgba(255, 255, 255, 0.7);
-  max-width: 34ch;
-  font-size: 0.95rem;
+  color: var(--color-muted);
+  max-width: 32ch;
+  font-size: 0.92rem;
+  line-height: 1.65;
   margin-bottom: 1.1rem;
 }
 
 .footer-address {
   font-style: normal;
-  font-size: 0.88rem;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--color-muted);
   margin-bottom: 1rem;
 }
 
 .footer-contact li + li,
 .footer-col li + li {
-  margin-top: 0.42rem;
+  margin-top: 0.45rem;
 }
 
 .footer-col a,
 .footer-col span,
 .footer-contact a,
 .footer-contact span {
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(240, 244, 255, 0.65);
   text-decoration: none;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
+  transition: color 0.15s ease;
 }
 
 .footer-col a:hover,
 .footer-contact a:hover {
-  color: #fff;
-  text-decoration: underline;
+  color: var(--color-blue);
+  text-decoration: none;
 }
 
+/* ─── Trust badges ───────────────────────────────────────────────────────── */
 .footer-trust {
-  margin-top: 1.35rem;
+  margin-top: 1.4rem;
 }
 
 .footer-trust-label {
-  font-size: 0.72rem;
-  font-weight: 800;
+  font-size: 0.68rem;
+  font-weight: 900;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: rgba(255, 255, 255, 0.5);
-  margin: 0 0 0.6rem;
+  letter-spacing: 0.12em;
+  color: var(--color-muted);
+  margin: 0 0 0.65rem;
 }
 
 .footer-payments {
@@ -172,16 +195,18 @@
 
 .footer-payments li {
   margin: 0 !important;
-  padding: 0.3rem 0.52rem;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.28rem 0.55rem;
+  border: 1px solid rgba(59, 130, 246, 0.18);
   border-radius: 7px;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--color-muted);
+  background: rgba(59, 130, 246, 0.05);
 }
 
+/* ─── Bottom bar ─────────────────────────────────────────────────────────── */
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(59, 130, 246, 0.1);
   padding: 1.1rem 0 1.4rem;
 }
 
@@ -197,27 +222,28 @@
 
 .footer-bottom p {
   margin: 0;
-  font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.52);
+  font-size: 0.8rem;
+  color: var(--color-muted);
 }
 
 .footer-legal {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 1.15rem;
+  gap: 0.35rem 1.1rem;
 }
 
 .footer-legal a {
-  font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.58);
+  font-size: 0.8rem;
+  color: var(--color-muted);
   text-decoration: none;
+  transition: color 0.15s ease;
 }
 
 .footer-legal a:hover {
-  color: #fff;
-  text-decoration: underline;
+  color: var(--color-blue);
 }
 
+/* ─── Responsive ─────────────────────────────────────────────────────────── */
 @media (max-width: 980px) {
   .footer-inner {
     grid-template-columns: 1.4fr 1fr 1fr;
@@ -251,7 +277,7 @@
 @media (max-width: 480px) {
   .footer-inner {
     grid-template-columns: 1fr;
-    gap: 1.6rem;
+    gap: 1.5rem;
   }
 
   .footer-newsletter-form {

@@ -1,29 +1,56 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   global.css — ShopEase design system
+   Theme: midnight navy · electric blue · warm gold
+   ═══════════════════════════════════════════════════════════════════════════ */
+
 :root {
-  --color-bg: #f8f1ea;
-  --color-bg-soft: #fffaf6;
-  --color-surface: rgba(255, 255, 255, 0.82);
-  --color-surface-strong: #ffffff;
-  --color-ink: #2a1b12;
-  --color-muted: #684f3d;
-  --color-accent: #9a5c35;
-  --color-accent-deep: #7a4224;
-  --color-saffron: #f2d3b0;
-  --color-gold-soft: #f9efe6;
-  --color-navy: #2b1a12;
-  --color-navy-deep: #1d120d;
-  --color-coral: #d49a68;
-  --color-coral-soft: #f9efe7;
-  --color-border: rgba(42, 27, 18, 0.08);
-  --color-danger: #b42318;
-  --shadow-sm: 0 16px 42px rgba(104, 62, 39, 0.12);
-  --shadow-lg: 0 24px 60px rgba(77, 43, 28, 0.15);
-  --radius: 20px;
-  --font-display: 'Georgia', 'Times New Roman', serif;
-  --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  --header-h: 78px;
-  --max-w: 1180px;
+  /* ── Palette ─────────────────────────────────────────────────────────── */
+  --color-bg:           #0a0e1a;
+  --color-bg-soft:      #0f1525;
+  --color-bg-card:      #141b2e;
+  --color-surface:      #1a2340;
+  --color-surface-2:    #1f2a4a;
+
+  --color-blue:         #3b82f6;
+  --color-blue-deep:    #1d4ed8;
+  --color-blue-soft:    rgba(59, 130, 246, 0.12);
+  --color-blue-glow:    rgba(59, 130, 246, 0.25);
+
+  --color-gold:         #f59e0b;
+  --color-gold-deep:    #d97706;
+  --color-gold-soft:    rgba(245, 158, 11, 0.12);
+
+  --color-ink:          #f0f4ff;
+  --color-muted:        #8899bb;
+  --color-accent:       #3b82f6;
+  --color-accent-deep:  #1d4ed8;
+  --color-danger:       #ef4444;
+
+  /* legacy aliases — keeps older component CSS working */
+  --color-saffron:      #f59e0b;
+  --color-coral:        #3b82f6;
+  --color-coral-soft:   rgba(59, 130, 246, 0.1);
+  --color-navy:         #0a0e1a;
+  --color-navy-deep:    #060810;
+
+  /* ── Borders & shadows ───────────────────────────────────────────────── */
+  --color-border:       rgba(59, 130, 246, 0.14);
+  --shadow-sm:          0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg:          0 16px 56px rgba(0, 0, 0, 0.5);
+
+  /* ── Shape ───────────────────────────────────────────────────────────── */
+  --radius:             16px;
+
+  /* ── Typography ──────────────────────────────────────────────────────── */
+  --font-display: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:    'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+  /* ── Layout ──────────────────────────────────────────────────────────── */
+  --header-h: 72px;
+  --max-w:    1180px;
 }
 
+/* ─── Reset ──────────────────────────────────────────────────────────────── */
 *,
 *::before,
 *::after {
@@ -39,10 +66,11 @@ body {
   min-height: 100vh;
   font-family: var(--font-body);
   color: var(--color-ink);
-  background:
-    radial-gradient(650px 360px at top left, rgba(154, 92, 53, 0.15), transparent 52%),
-    radial-gradient(700px 420px at top right, rgba(242, 211, 176, 0.22), transparent 40%),
-    linear-gradient(180deg, #f8f1ea 0%, #fffaf6 45%, #f7efe7 100%);
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse 900px 500px at 0% 0%,   rgba(59, 130, 246, 0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 700px 400px at 100% 30%, rgba(245, 158, 11, 0.05) 0%, transparent 55%),
+    radial-gradient(ellipse 600px 300px at 50% 100%, rgba(29, 78, 216, 0.06) 0%, transparent 55%);
   line-height: 1.6;
 }
 
@@ -50,15 +78,14 @@ body {
   min-height: 100vh;
 }
 
-h1,
-h2,
-h3,
-h4 {
+/* ─── Typography ─────────────────────────────────────────────────────────── */
+h1, h2, h3, h4 {
   font-family: var(--font-display);
-  font-weight: 700;
-  line-height: 1.12;
-  letter-spacing: -0.04em;
-  margin: 0 0 0.55rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.5rem;
+  color: var(--color-ink);
 }
 
 p {
@@ -66,12 +93,13 @@ p {
 }
 
 a {
-  color: var(--color-accent-deep);
+  color: var(--color-blue);
   text-decoration: none;
 }
 
 a:hover {
-  text-decoration: underline;
+  color: var(--color-gold);
+  text-decoration: none;
 }
 
 img {
@@ -85,11 +113,11 @@ ul {
   padding: 0;
 }
 
-button,
-input {
+button, input {
   font: inherit;
 }
 
+/* ─── Layout helpers ─────────────────────────────────────────────────────── */
 .page-block {
   width: min(100% - 2rem, var(--max-w));
   margin: 0 auto;
@@ -117,14 +145,15 @@ input {
 }
 
 .eyebrow {
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-accent-deep);
+  color: var(--color-blue);
   margin-bottom: 0.45rem;
 }
 
+/* ─── Buttons ────────────────────────────────────────────────────────────── */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -132,45 +161,51 @@ input {
   gap: 0.45rem;
   border: 1.5px solid transparent;
   border-radius: 999px;
-  padding: 0.82rem 1.45rem;
+  padding: 0.78rem 1.5rem;
   cursor: pointer;
   font-weight: 700;
+  font-size: 0.95rem;
   letter-spacing: 0.01em;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+  transition: background 0.2s ease, border-color 0.2s ease,
+              box-shadow 0.2s ease, transform 0.15s ease, color 0.2s ease;
 }
 
 .btn:active {
-  transform: translateY(1px) scale(0.99);
+  transform: scale(0.97);
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-deep));
+  background: var(--color-blue);
   color: #fff;
-  box-shadow: 0 12px 24px rgba(122, 66, 36, 0.22);
+  box-shadow: 0 4px 20px var(--color-blue-glow);
 }
 
 .btn-primary:hover {
-  background: linear-gradient(135deg, var(--color-accent-deep), var(--color-accent));
+  background: var(--color-blue-deep);
+  box-shadow: 0 6px 28px rgba(59, 130, 246, 0.38);
   text-decoration: none;
-  box-shadow: 0 16px 30px rgba(122, 66, 36, 0.26);
+  color: #fff;
 }
 
 .btn-ghost {
-  background: rgba(255, 255, 255, 0.42);
-  border-color: rgba(122, 66, 36, 0.2);
-  color: var(--color-accent-deep);
+  background: transparent;
+  border-color: rgba(59, 130, 246, 0.3);
+  color: var(--color-blue);
 }
 
 .btn-ghost:hover {
-  background: rgba(154, 92, 53, 0.08);
+  background: var(--color-blue-soft);
+  border-color: rgba(59, 130, 246, 0.5);
   text-decoration: none;
+  color: var(--color-blue);
 }
 
 .btn-block {
   width: 100%;
-  border-radius: 14px;
+  border-radius: 12px;
 }
 
+/* ─── Utility ────────────────────────────────────────────────────────────── */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -183,6 +218,7 @@ input {
   border: 0;
 }
 
+/* ─── Price / rating ─────────────────────────────────────────────────────── */
 .price-stack {
   display: flex;
   align-items: baseline;
@@ -191,7 +227,7 @@ input {
 }
 
 .price-now {
-  font-weight: 800;
+  font-weight: 900;
   color: var(--color-ink);
 }
 
@@ -211,7 +247,8 @@ input {
 }
 
 .star-row strong {
-  color: var(--color-ink);
+  color: var(--color-gold);
   font-family: var(--font-body);
   font-size: 0.9rem;
+  font-weight: 800;
 }
