@@ -1,23 +1,26 @@
 :root {
-  --color-bg: #f3eee6;
-  --color-bg-soft: #faf6ef;
-  --color-surface: #ffffff;
-  --color-ink: #171411;
-  --color-muted: #6a6158;
-  --color-accent: #c45c26;
-  --color-accent-deep: #8c3f16;
-  --color-saffron: #e0a106;
-  --color-navy: #1c2430;
-  --color-navy-deep: #121820;
-  --color-coral: #c45c26;
-  --color-coral-soft: #fde8d8;
-  --color-border: rgba(23, 20, 17, 0.11);
+  --color-bg: #f7f1ea;
+  --color-bg-soft: #fffaf4;
+  --color-surface: rgba(255, 255, 255, 0.72);
+  --color-surface-strong: #ffffff;
+  --color-ink: #1b160f;
+  --color-muted: #61554d;
+  --color-accent: #d96a3d;
+  --color-accent-deep: #9c4324;
+  --color-saffron: #f2b13d;
+  --color-gold-soft: #fde9bf;
+  --color-navy: #171a27;
+  --color-navy-deep: #0f1320;
+  --color-coral: #f6a77d;
+  --color-coral-soft: #fcefe7;
+  --color-border: rgba(27, 22, 15, 0.09);
   --color-danger: #b42318;
-  --shadow-sm: 0 16px 40px rgba(23, 20, 17, 0.08);
-  --radius: 18px;
-  --font-display: 'Fraunces', Georgia, serif;
-  --font-body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
-  --header-h: 72px;
+  --shadow-sm: 0 16px 42px rgba(28, 23, 19, 0.08);
+  --shadow-lg: 0 24px 60px rgba(34, 27, 20, 0.12);
+  --radius: 20px;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --header-h: 78px;
   --max-w: 1180px;
 }
 
@@ -37,10 +40,10 @@ body {
   font-family: var(--font-body);
   color: var(--color-ink);
   background:
-    radial-gradient(900px 420px at 0% -8%, rgba(224, 161, 6, 0.16), transparent 55%),
-    radial-gradient(780px 380px at 100% 0%, rgba(196, 92, 38, 0.12), transparent 50%),
-    linear-gradient(180deg, var(--color-bg) 0%, var(--color-bg-soft) 46%, #efe8dc 100%);
-  line-height: 1.55;
+    radial-gradient(650px 360px at top left, rgba(242, 177, 61, 0.2), transparent 52%),
+    radial-gradient(700px 420px at top right, rgba(217, 106, 61, 0.12), transparent 40%),
+    linear-gradient(180deg, #f7f1ea 0%, #fdf8f3 45%, #f4efe9 100%);
+  line-height: 1.6;
 }
 
 #root {
@@ -53,9 +56,9 @@ h3,
 h4 {
   font-family: var(--font-display);
   font-weight: 700;
-  line-height: 1.15;
-  margin: 0 0 0.5rem;
-  letter-spacing: -0.03em;
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  margin: 0 0 0.55rem;
 }
 
 p {
@@ -90,22 +93,22 @@ input {
 .page-block {
   width: min(100% - 2rem, var(--max-w));
   margin: 0 auto;
-  padding: 2.5rem 0 3.5rem;
+  padding: 2.75rem 0 3.5rem;
 }
 
 .section {
   width: min(100% - 2rem, var(--max-w));
   margin: 0 auto;
-  padding: 2.75rem 0;
+  padding: 2.85rem 0;
 }
 
 .section-head {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.6rem;
 }
 
 .section-head h1,
 .section-head h2 {
-  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-size: clamp(1.9rem, 3vw, 2.75rem);
 }
 
 .section-head p {
@@ -114,11 +117,11 @@ input {
 }
 
 .eyebrow {
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--color-muted);
+  color: var(--color-accent-deep);
   margin-bottom: 0.45rem;
 }
 
@@ -126,38 +129,40 @@ input {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
   border: 1.5px solid transparent;
   border-radius: 999px;
-  padding: 0.78rem 1.45rem;
+  padding: 0.82rem 1.45rem;
   cursor: pointer;
   font-weight: 700;
   letter-spacing: 0.01em;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
 }
 
 .btn:active {
-  transform: scale(0.98);
+  transform: translateY(1px) scale(0.99);
 }
 
 .btn-primary {
-  background: var(--color-accent);
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-deep));
   color: #fff;
+  box-shadow: 0 12px 24px rgba(157, 67, 36, 0.2);
 }
 
 .btn-primary:hover {
-  background: var(--color-accent-deep);
+  background: linear-gradient(135deg, var(--color-accent-deep), var(--color-accent));
   text-decoration: none;
+  box-shadow: 0 16px 30px rgba(157, 67, 36, 0.23);
 }
 
 .btn-ghost {
-  background: transparent;
-  border-color: rgba(196, 92, 38, 0.35);
+  background: rgba(255, 255, 255, 0.42);
+  border-color: rgba(157, 67, 36, 0.25);
   color: var(--color-accent-deep);
 }
 
 .btn-ghost:hover {
-  background: rgba(196, 92, 38, 0.08);
+  background: rgba(217, 106, 61, 0.08);
   text-decoration: none;
 }
 

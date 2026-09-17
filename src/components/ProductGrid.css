@@ -6,9 +6,9 @@
 
 .product-grid-label {
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 800;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-accent-deep);
 }
@@ -16,7 +16,7 @@
 .product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 1.25rem;
+  gap: 1.3rem;
 }
 
 .product-grid-empty {
