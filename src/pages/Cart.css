@@ -602,10 +602,12 @@
   }
 }
 
-cdvfdfvs vfdcs vxcvsdv vdcsd vdcdscv vdfv vsdvsv
-cdsaw vfsdc vfsdv vfsdv czscdse vfsdfw vvdfv sfvsfv v33 bhvjbdhbv bcsbhdbv 
-nckjsdnc cjncdhjvb vhbfvhj  nsjcnjhs bchsdkj cieufh bshcb shbdc a,dhbc bchdskjhbc bahdcbkac 
-njcshbc ahbchjcn shbhs cnjsdc kajhbsc nckjsd njkchs dc akjscryrue iueyr pqoeiuyqka
-mcnhsiapw nuiouhd hiudqe qibb diqh wniduqw  qbhdbhqbd iqudh dbhqbd qdhuqhd qhdbbd bqhbd dhqbd 
-ndajd bhdbas bdhewbd bhbcja uehyqbf bhcja hduiwhdnahcj bchdsuey khbsdc uebc cbjhsc bhdcb ahbs ahb
-najn bchjbc hbadcb ahsbca jxbahx ahbxa hcbahbc
+.content-block {
+  font-color: pink;
+  text-size : 0.08rem;
+  padding: 0.5rem;
+  text-align: center;
+  font-size : 8;
+  align-items: center;
+  flex-direction: column;
+}
