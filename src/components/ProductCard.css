@@ -11,8 +11,8 @@
 
 .product-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(157, 67, 36, 0.18);
-  box-shadow: 0 20px 42px rgba(23, 20, 17, 0.12);
+  border-color: rgba(93, 59, 208, 0.18);
+  box-shadow: 0 20px 42px rgba(29, 21, 51, 0.12);
 }
 
 .product-image-wrap {
@@ -36,7 +36,7 @@
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  box-shadow: 0 10px 25px rgba(157, 67, 36, 0.22);
+  box-shadow: 0 10px 25px rgba(93, 59, 208, 0.22);
 }
 
 .product-image-wrap img {
