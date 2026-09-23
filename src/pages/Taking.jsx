@@ -156,14 +156,3 @@ export default function CustomerCare() {
     </div>
   )
 }
-
-.content {
-  text-style: italic;
-  text-color: PrefetchPageLinks;
-  font-color: PrefetchPageLinks;
-  display: center;
-  padding: NamedNodeMap;
-  justify-content: center;
-  font-color: PublicKeyCredential;
-  
-}

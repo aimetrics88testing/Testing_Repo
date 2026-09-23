@@ -6,11 +6,11 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(10, 14, 26, 0.88);
-  backdrop-filter: blur(20px);
+  background: rgba(247, 242, 233, 0.94);
+  backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(59, 130, 246, 0.12);
-  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 4px 24px rgba(62, 45, 31, 0.06);
   color: #fff;
 }
 
@@ -31,7 +31,7 @@
   font-family: var(--font-display);
   font-size: 1.45rem;
   font-weight: 800;
-  color: #fff;
+  color: var(--color-ink);
   letter-spacing: -0.04em;
   text-decoration: none;
   flex-shrink: 0;
@@ -39,7 +39,7 @@
 }
 
 .brand:hover {
-  color: var(--color-gold);
+  color: var(--color-blue);
   text-decoration: none;
 }
 
@@ -48,8 +48,8 @@
   place-items: center;
   width: 2rem;
   height: 2rem;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--color-blue), var(--color-blue-deep));
+  border-radius: 2px;
+  background: var(--color-blue);
   color: #fff;
   font-family: var(--font-display);
   font-size: 1.05rem;
@@ -68,17 +68,17 @@
 
 .header-search input {
   width: 100%;
-  border: 1px solid rgba(59, 130, 246, 0.2);
-  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
   padding: 0.62rem 1.1rem;
-  background: rgba(255, 255, 255, 0.05);
-  color: #fff;
+  background: rgba(255, 253, 248, 0.75);
+  color: var(--color-ink);
   font-size: 0.9rem;
   transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .header-search input::placeholder {
-  color: rgba(255, 255, 255, 0.4);
+  color: var(--color-muted);
 }
 
 .header-search input:focus {
@@ -160,8 +160,8 @@
   align-items: center;
   gap: 0.35rem;
   padding: 0.5rem 0.85rem;
-  border-radius: 999px;
-  color: rgba(255, 255, 255, 0.75);
+  border-radius: 2px;
+  color: var(--color-muted);
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
@@ -173,8 +173,8 @@
 
 .nav-link:hover,
 .nav-link.active {
-  background: rgba(59, 130, 246, 0.12);
-  color: #fff;
+  background: var(--color-blue-soft);
+  color: var(--color-ink);
   text-decoration: none;
 }
 
@@ -280,10 +280,10 @@
   justify-content: center;
   width: 2.35rem;
   height: 2.35rem;
-  border-radius: 50%;
-  color: rgba(255, 255, 255, 0.8);
-  border: 1.5px solid rgba(59, 130, 246, 0.25);
-  background: rgba(59, 130, 246, 0.08);
+  border-radius: 2px;
+  color: var(--color-ink);
+  border: 1.5px solid var(--color-border);
+  background: transparent;
   flex-shrink: 0;
   transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }

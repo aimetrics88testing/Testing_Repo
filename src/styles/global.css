@@ -4,47 +4,47 @@
    ═══════════════════════════════════════════════════════════════════════════ */
 
 :root {
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: 'Trebuchet MS', 'Segoe UI', sans-serif;
+
   /* ── Palette ─────────────────────────────────────────────────────────── */
-  --color-bg:           #0a0e1a;
-  --color-bg-soft:      #0f1525;
-  --color-bg-card:      #141b2e;
-  --color-surface:      #1a2340;
-  --color-surface-2:    #1f2a4a;
+  --color-bg:           #f7f2e9;
+  --color-bg-soft:      #fffaf2;
+  --color-bg-card:      #fffdf8;
+  --color-surface:      #fffdf8;
+  --color-surface-2:    #f0e8dc;
 
-  --color-blue:         #3b82f6;
-  --color-blue-deep:    #1d4ed8;
-  --color-blue-soft:    rgba(59, 130, 246, 0.12);
-  --color-blue-glow:    rgba(59, 130, 246, 0.25);
+  --color-blue:          #e4573d;
+  --color-blue-deep:     #b9382d;
+  --color-blue-soft:     rgba(228, 87, 61, 0.1);
+  --color-blue-glow:     rgba(228, 87, 61, 0.22);
 
-  --color-gold:         #f59e0b;
-  --color-gold-deep:    #d97706;
-  --color-gold-soft:    rgba(245, 158, 11, 0.12);
+  --color-gold:          #e7a93b;
+  --color-gold-deep:     #bd7e1e;
+  --color-gold-soft:     rgba(231, 169, 59, 0.15);
 
-  --color-ink:          #f0f4ff;
-  --color-muted:        #8899bb;
-  --color-accent:       #3b82f6;
-  --color-accent-deep:  #1d4ed8;
-  --color-danger:       #ef4444;
+  --color-ink:          #201c18;
+  --color-muted:        #766d63;
+  --color-accent:       #e4573d;
+  --color-accent-deep:  #b9382d;
+  --color-danger:       #c94332;
 
   /* legacy aliases — keeps older component CSS working */
-  --color-saffron:      #f59e0b;
-  --color-coral:        #3b82f6;
-  --color-coral-soft:   rgba(59, 130, 246, 0.1);
-  --color-navy:         #0a0e1a;
-  --color-navy-deep:    #060810;
+  --color-saffron:      #e7a93b;
+  --color-coral:        #e4573d;
+  --color-coral-soft:   rgba(228, 87, 61, 0.1);
+  --color-navy:         #201c18;
+  --color-navy-deep:    #15120f;
 
   /* ── Borders & shadows ───────────────────────────────────────────────── */
-  --color-border:       rgba(59, 130, 246, 0.14);
-  --shadow-sm:          0 4px 24px rgba(0, 0, 0, 0.35);
-  --shadow-lg:          0 16px 56px rgba(0, 0, 0, 0.5);
+  --color-border:       rgba(32, 28, 24, 0.12);
+  --shadow-sm:          0 8px 24px rgba(62, 45, 31, 0.08);
+  --shadow-lg:          0 18px 60px rgba(62, 45, 31, 0.14);
 
   /* ── Shape ───────────────────────────────────────────────────────────── */
-  --radius:             16px;
+  --radius:             4px;
 
   /* ── Typography ──────────────────────────────────────────────────────── */
-  --font-display: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
-  --font-body:    'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
-
   /* ── Layout ──────────────────────────────────────────────────────────── */
   --header-h: 72px;
   --max-w:    1180px;
