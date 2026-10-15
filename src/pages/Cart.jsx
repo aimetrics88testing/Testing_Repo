@@ -15,9 +15,11 @@ export default function Cart() {
     return (
       <div className="cart-empty-page">
         <div className="cart-empty-panel">
-          <p className="cart-kicker">Cart</p>
-          <h1>Your bag is empty</h1>
-          <p>Add featured picks or browse a category to get started.</p>
+          <div className="content-block">
+            <p className="cart-kicker">Cart</p>
+            <h1>Your bag is empty</h1>
+            <p>Add featured picks or browse a category to get started.</p>
+          </div>
           <div className="cart-empty-actions">
             <Link to="/" className="btn btn-primary">
               Shop featured
@@ -42,7 +44,7 @@ export default function Cart() {
   return (
     <div className="page-block cart-page">
       <div className="cart-header">
-        <div>
+        <div className="content">
           <p className="cart-kicker">Cart</p>
           <h1>Your bag</h1>
           <p className="cart-count">
