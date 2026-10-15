@@ -46,7 +46,7 @@ export default function Cart() {
       <div className="cart-header">
         <div className="content">
           <p className="cart-kicker">Cart</p>
-          <h1>Your bag</h1>
+          <h1>Your shopping bag</h1>
           <p className="cart-count">
             {itemCount} {itemCount === 1 ? 'item' : 'items'} · ₹{subtotal.toLocaleString('en-IN')}
           </p>
