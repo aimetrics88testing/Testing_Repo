@@ -18,7 +18,7 @@ export default function Cart() {
           <div className="content-block">
             <p className="cart-kicker">Cart</p>
             <h1>Your bag is empty</h1>
-            <p>Add featured picks or browse a category to get started.</p>
+            <p>Start with featured picks, or jump into a category and add a few things.</p>
           </div>
           <div className="cart-empty-actions">
             <Link to="/" className="btn btn-primary">
@@ -38,7 +38,7 @@ export default function Cart() {
   const amountToFreeShip = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal)
 
   const handleCheckout = () => {
-    setCheckoutNote('Checkout is a demo step for now — your cart totals are ready in INR.')
+    setCheckoutNote('Order noted for this demo — totals above are in Indian Rupees.')
   }
 
   return (
@@ -133,7 +133,7 @@ export default function Cart() {
           <p className="summary-note">Taxes shown at final confirmation. Prices in Indian Rupees.</p>
 
           <button type="button" className="btn btn-primary btn-block" onClick={handleCheckout}>
-            Proceed to checkout
+            Place order
           </button>
           {checkoutNote && <p className="cart-checkout-note">{checkoutNote}</p>}
           <Link to="/" className="continue-link">

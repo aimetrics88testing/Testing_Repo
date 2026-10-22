@@ -175,7 +175,7 @@ export default function Header() {
 
         <div className="header-actions">
           <NavLink to="/cart" className="nav-link cart-link" onClick={closeAll}>
-            Bag
+            Cart
             {itemCount > 0 && <span className="cart-badge">{itemCount}</span>}
           </NavLink>
 

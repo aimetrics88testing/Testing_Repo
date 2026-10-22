@@ -19,14 +19,14 @@ export default function Home() {
         <div className="hero-inner">
           <div className="hero-copy">
             <p className="hero-kicker">Mumbai · Est. for everyday India</p>
-            <h1>Shop the week without the noise.</h1>
+            <h1>Shop this week. Skip the noise.</h1>
             <p className="hero-sub">
               Fashion, electronics, beauty, medicines, and home — curated aisles, honest offers,
               and a bag that totals in ₹.
             </p>
             <div className="hero-actions">
               <a href="#featured" className="btn btn-primary">
-                Shop featured
+                Shop now
               </a>
               <Link to="/offers" className="btn btn-ghost">
                 This week’s deals
