@@ -17,12 +17,12 @@ export default function Cart() {
         <div className="cart-empty-panel">
           <div className="content-block">
             <p className="cart-kicker">Cart</p>
-            <h1>Your bag is empty</h1>
-            <p>Start with featured picks, or jump into a category and add a few things.</p>
+            <h1>Your cart is empty</h1>
+            <p>Browse featured picks or a category, then add what you need.</p>
           </div>
           <div className="cart-empty-actions">
             <Link to="/" className="btn btn-primary">
-              Shop featured
+              Browse the store
             </Link>
             <Link to="/offers" className="btn btn-ghost">
               View offers
@@ -46,13 +46,13 @@ export default function Cart() {
       <div className="cart-header">
         <div className="content">
           <p className="cart-kicker">Cart</p>
-          <h1>Your shopping bag</h1>
+          <h1>Your cart</h1>
           <p className="cart-count">
             {itemCount} {itemCount === 1 ? 'item' : 'items'} · ₹{subtotal.toLocaleString('en-IN')}
           </p>
         </div>
         <button type="button" className="btn btn-ghost" onClick={clearCart}>
-          Clear bag
+          Clear cart
         </button>
       </div>
 

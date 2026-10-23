@@ -18,7 +18,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-inner">
           <div className="hero-copy">
-            <p className="hero-kicker">Mumbai · Est. for everyday India</p>
+            <p className="hero-kicker">ShopEase · Mumbai</p>
             <h1>Shop this week. Skip the noise.</h1>
             <p className="hero-sub">
               Fashion, electronics, beauty, medicines, and home — curated aisles, honest offers,
