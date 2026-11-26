@@ -363,6 +363,21 @@
   color: var(--ct-red);
 }
 
+.remove-btn:focus-visible {
+  outline: 2px solid var(--ct-accent);
+  outline-offset: 2px;
+}
+
+.cart-item-side .line-total {
+  padding: 0.15rem 0.35rem;
+  border-radius: 8px;
+  background: var(--ct-accent-soft);
+}
+
+.cart-item:focus-within {
+  background: rgba(255, 255, 255, 0.94);
+}
+
 /* ═══════════════════════════════════════════════════════════════════════════
    ORDER SUMMARY PANEL
    ═══════════════════════════════════════════════════════════════════════════ */
