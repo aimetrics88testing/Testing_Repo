@@ -4,9 +4,9 @@
 
 .site-footer {
   margin-top: auto;
-  background: var(--color-bg-card);
-  border-top: 1px solid rgba(59, 130, 246, 0.12);
-  color: var(--color-ink);
+  background: linear-gradient(180deg, #2a1f18 0%, #1a1410 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .footer-kicker {
@@ -15,15 +15,13 @@
   font-weight: 900;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-blue);
+  color: var(--color-gold);
 }
 
 /* ─── Newsletter strip ───────────────────────────────────────────────────── */
 .footer-newsletter {
-  border-bottom: 1px solid rgba(59, 130, 246, 0.1);
-  background: linear-gradient(135deg,
-    rgba(59, 130, 246, 0.07) 0%,
-    rgba(245, 158, 11, 0.05) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(231, 169, 59, 0.08);
 }
 
 .footer-newsletter-inner {
@@ -40,14 +38,14 @@
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 800;
-  color: var(--color-ink);
+  color: #fff;
   margin: 0 0 0.3rem;
   letter-spacing: -0.03em;
 }
 
 .footer-newsletter-copy p {
   margin: 0;
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.68);
   font-size: 0.93rem;
 }
 
@@ -62,16 +60,16 @@
   flex: 1;
   min-width: 0;
   padding: 0.72rem 1rem;
-  border: 1px solid rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 999px;
-  background: rgba(59, 130, 246, 0.05);
-  color: var(--color-ink);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
   font-size: 0.9rem;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .footer-newsletter-form input::placeholder {
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.45);
 }
 
 .footer-newsletter-form input:focus {
@@ -84,8 +82,8 @@
   padding: 0.72rem 1.3rem;
   border: none;
   border-radius: 999px;
-  background: var(--color-blue);
-  color: #fff;
+  background: var(--color-gold);
+  color: var(--color-ink);
   font-weight: 800;
   font-size: 0.9rem;
   cursor: pointer;
@@ -114,7 +112,7 @@
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 800;
-  color: var(--color-ink);
+  color: #fff;
   text-decoration: none;
   margin-bottom: 0.85rem;
   letter-spacing: -0.04em;
@@ -132,12 +130,12 @@
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: var(--color-blue);
+  color: var(--color-gold);
   margin: 0 0 1rem;
 }
 
 .footer-col-brand p {
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.68);
   max-width: 32ch;
   font-size: 0.92rem;
   line-height: 1.65;
@@ -148,7 +146,7 @@
   font-style: normal;
   font-size: 0.86rem;
   line-height: 1.65;
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.58);
   margin-bottom: 1rem;
 }
 
@@ -169,7 +167,7 @@
 
 .footer-col a:hover,
 .footer-contact a:hover {
-  color: var(--color-blue);
+  color: #fff;
   text-decoration: none;
 }
 
@@ -183,7 +181,7 @@
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.5);
   margin: 0 0 0.65rem;
 }
 
@@ -196,17 +194,17 @@
 .footer-payments li {
   margin: 0 !important;
   padding: 0.28rem 0.55rem;
-  border: 1px solid rgba(59, 130, 246, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 7px;
   font-size: 0.7rem;
   font-weight: 700;
-  color: var(--color-muted);
-  background: rgba(59, 130, 246, 0.05);
+  color: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 /* ─── Bottom bar ─────────────────────────────────────────────────────────── */
 .footer-bottom {
-  border-top: 1px solid rgba(59, 130, 246, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding: 1.1rem 0 1.4rem;
 }
 
@@ -223,7 +221,7 @@
 .footer-bottom p {
   margin: 0;
   font-size: 0.8rem;
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.48);
 }
 
 .footer-legal {
@@ -234,13 +232,13 @@
 
 .footer-legal a {
   font-size: 0.8rem;
-  color: var(--color-muted);
+  color: rgba(255, 255, 255, 0.55);
   text-decoration: none;
   transition: color 0.15s ease;
 }
 
 .footer-legal a:hover {
-  color: var(--color-blue);
+  color: #fff;
 }
 
 /* ─── Responsive ─────────────────────────────────────────────────────────── */

@@ -19,10 +19,12 @@ export default function Home() {
         <div className="hero-inner">
           <div className="hero-copy">
             <p className="hero-kicker">ShopEase · Mumbai</p>
-            <h1>Shop this week. Skip the noise.</h1>
+            <h1>
+              Shop this week. Skip the <em>noise</em>.
+            </h1>
             <p className="hero-sub">
-              Fashion, electronics, beauty, medicines, and home — curated aisles, honest offers,
-              and a bag that totals in ₹.
+              Six clear aisles — fashion, tech, beauty, medicine, and home — with honest ₹ prices
+              from browse to bag.
             </p>
             <div className="hero-actions">
               <a href="#featured" className="btn btn-primary">
